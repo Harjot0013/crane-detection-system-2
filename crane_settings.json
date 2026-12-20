@@ -1,0 +1,44 @@
+{
+  "model_path": "best (1).pt",
+  "camera": "rtsp://admin:Admin%40123@192.168.1.64:554/Streaming/Channels/102",
+  "classes": [
+    "crane"
+  ],
+  "conf": 0.6,
+  "min_w": 100,
+  "min_ratio": 1.4,
+  "confirm_n": 4,
+  "min_red": 0,
+  "zone_x": [
+    0,
+    100
+  ],
+  "zone_y": [
+    0,
+    100
+  ],
+  "skip": 2,
+  "imgsz": 640,
+  "rule": "CLOSER",
+  "limit": 3.0,
+  "alarm_if_none": false,
+  "frames_needed": 4,
+  "hold_seconds": 2,
+  "camera_loss_alarm_sec": 0,
+  "ref_dist": 2.5,
+  "ref_w": 300,
+  "relay_enabled": true,
+  "relay_type": "plc",
+  "relay_ip": "192.168.1.100",
+  "relay_port": 502,
+  "relay_coil": 0,
+  "relay_on_url": "http://192.168.1.101/relay/0?turn=on",
+  "relay_off_url": "http://192.168.1.101/relay/0?turn=off",
+  "plc_ip": "192.168.0.1",
+  "plc_rack": 0,
+  "plc_slot": 2,
+  "plc_db": 1,
+  "plc_byte": 0,
+  "plc_bit": 0,
+  "plc_hb_bit": 1
+}
